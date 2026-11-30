@@ -1,24 +1,59 @@
 # Superstore-sales-analysis-
-## Project Overview
-An interactive Superstore Sales Analysis Dashboard created using Microsoft Power BI. This project visualizes sales, profit, quantity, state-wise sales, category-wise sales, monthly sales trends, top 10 customers, and payment modes.
+# Data Analytics Internship Projects
 
-## Tools Used
-- Microsoft Power BI
-- Power Query
-- CSV Dataset
+This repository contains all four tasks completed during my Data Analytics Internship.
 
-## Dashboard Features
+## Task 1: Big Data Analysis
+- Technology: Python, PySpark
+- Dataset: Superstore Sales
+- Data cleaning and aggregation
+- Category-wise and State-wise sales analysis
+- Customer and Payment Mode analysis
+- Scalability demonstration
+
+## Task 2: Predictive Analysis
+- Algorithm: Random Forest Classifier
+- Dataset: Titanic
+- Data preprocessing and feature selection
+- Model training and testing
+- Accuracy: 82.12%
+
+## Task 3: Interactive Dashboard
+- Tool: Microsoft Power BI
 - Total Sales, Profit and Quantity KPIs
-- Sales by Category
-- State-wise Sales Analysis
+- Category-wise and State-wise sales
 - Monthly Sales Trend
-- Top 10 Customers by Sales
-- Sales by Payment Mode
-- Category and State Filters (Slicers)
+- Top 10 Customers
+- Payment Mode Analysis
+- Interactive Filters
 
-## Objective
-To analyze sales data and identify useful business insights through interactive visualizations.
+## Task 4: Sentiment Analysis
+- Technology: Python, NLP, Scikit-learn
+- Dataset: IMDb Movie Reviews
+- Text Preprocessing
+- TF-IDF Feature Extraction
+- Multinomial Naive Bayes Algorithm
+- Positive and Negative Sentiment Prediction
+- Accuracy: 83.53%
 
-## Files Included
-- Power BI Dashboard (.pbix)
-- Sales Dataset (.csv)
+## Technologies Used
+- Python
+- PySpark
+- Pandas
+- NumPy
+- Scikit-learn
+- NLP
+- Power BI
+- SQL
+
+## Repository Contents
+- Task 1 Big Data Analysis Notebook
+- Task 2 Predictive Analysis Notebook
+- Task 3 Power BI Dashboard
+- Task 4 Sentiment Analysis Notebook
+- Dataset Files
+
+## Author
+Shivangi Choudhary
+
+B.Tech – Computer Science (AI & ML)
